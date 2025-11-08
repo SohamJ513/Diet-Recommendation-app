@@ -1,0 +1,966 @@
+user_id,food_name,rating
+User_1,Sago cutlet/vadas (Sabudana cutlet/vadas),4
+User_1,Vegetarian club sandwich,2
+User_1,Hot cheese souffle,2
+User_1,Soya chunks and peas (Nutrinugget matar),3
+User_1,Sunflower cookies,3
+User_1,Sweetened yogurt (Shrikhand),5
+User_1,Jam tart,5
+User_1,Ducheese potato,1
+User_1,Raw turnip with coconut ,1
+User_1,Gram flour poori (Besan poori),5
+User_1,Apple and honey sorbet (Seb aur shehad ka sharbat),5
+User_2,Talaumein soup,1
+User_2,Spanish omelette/omlet,3
+User_2,Split bengal gram dal and vegetable pulao (Channa dal and vegetable pulao),3
+User_2,Onion raita (Pyaaz ka raita),4
+User_2,Tomato and cucumber sandwich (Tamatar aur kheere ka sandwich),2
+User_2,Moong dal halwa,3
+User_2,Vanilla ice cream with apples in hot cherry sauce,3
+User_2,Semolina ladoo with khoya (Suji/Rava aur khoye ke ladoo ),5
+User_2,Sprouted moong poha ,5
+User_2,Vegetable and mayonnaise sandwich,1
+User_3,Waldroff salad,2
+User_3,Plain khitchdi (Plain khichri/khichdi),3
+User_3,Gujarati handvo ,4
+User_3,Tandoori fish,5
+User_3,Gun powder chutney,2
+User_3,Buckwheat pancake (Khura),2
+User_3,Potato pickle (Aloo ka achaar),4
+User_3,Flan pastry,1
+User_3,Fish finger,5
+User_3,Peach blueberry preserves,2
+User_3,Green gram whole with baghar (Sabut moong dal with tadka),5
+User_4,Dry masala chops,3
+User_4,Paneer shaslik/tikka,5
+User_4,Jackfruit fritters (Ponsa mulik/Kathal ka pakora),2
+User_4,Dum aloo,3
+User_4,Black channa pulao/ Bengal gram pulao (Kale chane ka pulao),1
+User_4,Coconut burfi (Nariyal ki burfi),2
+User_5,Peanut sago vada (Sabudana mungfali vada),1
+User_5,Pickled cabbage ,2
+User_5,Orange souffle,2
+User_5,Coconut pickle (Nariyal ka aachar),2
+User_5,Pumpkin halwa (Kaddu ka halwa),4
+User_5,Meat consomme (with mutton),3
+User_5,Cucumber sandwich (Kheere ka sandwich),2
+User_5,Cold chocolate souffle,2
+User_5,Cheese and mushroom omelette/omlet,1
+User_6,Wheat flakes,4
+User_6,Paneer kaathi roll,5
+User_6,Chinese cabbage and meat ball soup,4
+User_6,Semolina burfi (Suji/Rava burfi),2
+User_6,Green chutney,5
+User_6,Ice box cookies,2
+User_6,Almond cardamom cake (Badam elaichi cake),1
+User_6,Vegetables stir fry ,2
+User_6,Spaghetti and cheese balls in tomato sauce,4
+User_6,Cream puffs,3
+User_7,Khoa ladoo,2
+User_7,Poori,4
+User_7,Raw turnip with coconut ,1
+User_7,Fish orly,5
+User_7,Saffron biscuit (Kesar biscuit),2
+User_7,Whole urad (Urad ki dal),2
+User_7,Chicken and cheese souffle,5
+User_7,Soya seekh kebab,5
+User_7,Vegeterian scotch egg,1
+User_7,Shammi kebab,3
+User_7,Semolina dosa (Suji/Rava dosa),2
+User_7,Semolina porridge (Suji/Rava daliya),1
+User_7,Methi parantha/paratha,5
+User_7,Cauliflower pakora/pakoda (Phoolgobhi ke pakode),1
+User_8,Gulab jamun with milk powder,1
+User_8,Spinach soup (Palak ka soup),1
+User_8,Peas poori (Matar ki poori),5
+User_8,Boondi raita,2
+User_8,Mint and coriander chutney (Pudinay aur dhaniye ki chutney),3
+User_8,Semolina dosa (Suji/Rava dosa),3
+User_8,Orange cream tart,2
+User_8,Sattu drink,2
+User_8,Washed moong dal (Dhuli moong ki dal),3
+User_8,Oats burfi,4
+User_8,Walnut chutney (Akhrot ki chutney),1
+User_8,Ghujia/Lavang latika,1
+User_9,Tomato chicken,2
+User_9,Sesame biscuit (Til ke biscuit),5
+User_9,Peach melba ice cream,4
+User_9,Orange omelette/omlet,5
+User_9,Dum aloo,5
+User_9,Pineapple upside down pudding,5
+User_10,Masala dosa,4
+User_10,Penne platter,5
+User_10,Cauliflower potato canjee,5
+User_10,Dessicated coconut chutney (Sookhe kase nariyal ki chutney) ,4
+User_10,Savoury puffs,4
+User_10,Amaranth ladoo (Rajgira ladoo),4
+User_10,Hot tea (Garam Chai),2
+User_10,Scotch egg,1
+User_11,Almond biscuit (Badam ke biscuit),4
+User_11,Salami sandwich,1
+User_11,Shepherd's pie (vegetarian),1
+User_11,Saunth/Sonth chutney with ginger,4
+User_11,Vegetable and mayonnaise sandwich,5
+User_12,Salami sandwich,5
+User_12,Dal makhani,1
+User_12,Cold chocolate souffle,5
+User_12,Baked egg ,4
+User_12,Egg drop soup,3
+User_12,Dry washed urad,2
+User_12,Creamed spinach,2
+User_13,Sesame ladoo (Til ke ladoo),4
+User_13,Apple oats chia seed smoothie,2
+User_13,Sunflower cookies,4
+User_13,Carrot apple sandwich (Gajar aur seb ka sandwich),5
+User_13,Garlic chickpea soup (Lahasun aur chane ka shoraba),3
+User_13,Apple mousse,4
+User_13,Cracked wheat porridge (Meetha daliya),3
+User_13,Paneer pakora/pakoda,2
+User_13,Gunjia,4
+User_13,Pasta salad,4
+User_13,Spinach paneer (Palak paneer),2
+User_13,Al yakhani,2
+User_13,Mango milkshake (Aam milkshake),1
+User_14,Cheese and tomato sandwich (toasted) (Cheese aur tamatar ke sandwich (toasted)),3
+User_14,Lem-o-gin,1
+User_14,Tomato aspic,1
+User_14,Bengal fish curry (Bengali machli curry),2
+User_14,Cream of mushroom soup,4
+User_14,Crispy okra/Crispy lady's fingers (Karare bhindi),5
+User_14,Cauliflower canjee (Phoolgobhi ki canjee),3
+User_14,Scotch egg,1
+User_15,Christmas cake,2
+User_15,Onion raita (Pyaaz ka raita),5
+User_15,Plain khitchdi (Plain khichri/khichdi),3
+User_15,Minced meat cutlet,4
+User_15,Carrot halwa (Gajar ka halwa),4
+User_15,Bacon and mushroom pancake,4
+User_15,Boondi raita,1
+User_15,Chocolate cream shells,3
+User_15,Gram flour and semolina dhokla (Besan suji dhokla),3
+User_15,Poori,1
+User_15,Home made egg noodles,3
+User_15,Egg curry (Anda curry),1
+User_16,Cauliflower basket,4
+User_16,Methi thepla,4
+User_16,Egg curry (Anda curry),2
+User_16,Pineapple upside down pudding,2
+User_16,Methi malai paneer,5
+User_16,Beans with coconut (Nariyal aur sem/phali; Beans thoran),2
+User_16,Stuffed baked potatoes ,2
+User_16,Tutti fruitti biscuit,2
+User_16,Boiled rice (Uble chawal),2
+User_16,Pancake,1
+User_16,Nannari sharbat,5
+User_16,Cream of mixed vegetable soup,2
+User_16,Cold chocolate souffle,5
+User_16,Black forest gateau,3
+User_17,Vegeterian scotch egg,3
+User_17,Kadhai Paneer,1
+User_17,Spaghetti and cheese balls in tomato sauce,4
+User_17,Sattu drink,5
+User_17,Wheat and gram flour ladoo (Atta besan ladoo),3
+User_17,Poshtik chilla/cheela,1
+User_17,Vegetable jalfrezi,2
+User_17,Cream of potato soup,1
+User_17,Instant idli (with semolina),2
+User_17,Mayonnaise without eggs,5
+User_17,Semolina upma (Suji/Rava upma),5
+User_17,"Cauliflower, pea and potato bhujia (Phoolgobhi, matar aur aloo bhujia)",1
+User_17,Vegetable seekh kebab,1
+User_18,Ghiya/Lauki Kofta Curry,1
+User_18,Fruit Punch (with fresh juices),4
+User_18,Peanut and tomato sandwich (Moongfali aur tamatar ka sandwich),3
+User_18,Cheese and mushroom tart,3
+User_18,Paneer pea sandwich (toasted) (Paneer matar ka sandwich),1
+User_18,Bhatura,4
+User_19,Moong bean dosa (Pesarattu),1
+User_19,Masala dosa paneer fillings,5
+User_19,Paneer shaslik/tikka,3
+User_19,Cracked wheat porridge (Meetha daliya),2
+User_19,Rasam with lemon (Nimmakaya rasam/Nimmakaya charu/Elumichai rasam/Nimbe hannina saaru),3
+User_19,Jam and fruit pancake,5
+User_20,Chicken curry,5
+User_20,Sweet potato biscuit (Shakarkand ke biscuit),3
+User_20,Apple mousse,1
+User_20,Vegetable namkeen jave,2
+User_20,Coconut burfi (Nariyal ki burfi),2
+User_20,Egg and tomato sandwich (Ande aur tamatar ka sandwich),3
+User_20,Cold coffee (with cream),3
+User_20,Sesame biscuit (Til ke biscuit),2
+User_21,Apple kheer (Seb ki kheer),3
+User_21,Kidney bean sandwich with cottage cheese,3
+User_21,Paneer pulao,4
+User_21,Peas kachori (Matar kachori),1
+User_21,Jal jeera,5
+User_21,Chicken stock,5
+User_21,Fish pie,1
+User_21,Fruit puree tart,1
+User_21,Apple cinnamon pie,3
+User_21,Wheat flakes,5
+User_21,Cold coffee (with cream),1
+User_21,Vegetable namkeen jave,5
+User_21,Chicken curry,1
+User_21,Mathri,2
+User_22,Cheese and tomato sandwich (Cheese aur tamatar ke sandwich),3
+User_22,Vegetable burger,1
+User_22,Whey soup,4
+User_22,Apple snowballs,1
+User_22,Putharekulu,1
+User_22,Stuffed bittergourd (wet) (Bharwa karele),1
+User_22,Fruit delight,3
+User_22,Paaner do pyaza,2
+User_22,Cucumber sharbat (Kheere ka sharbat),3
+User_22,Gravy for kofta,2
+User_22,Rice kheer (Chawal ki kheer),4
+User_22,Pineapple raita (Ananas ka raita),4
+User_23,Tomato onion raita (Tamatar aur pyaaz ka raita),4
+User_23,Custard tart,4
+User_23,Pizza,5
+User_23,Ice box cookies,2
+User_23,Lotus stem pickle (Kamal kakdi ka achar),1
+User_23,Potato stuffed poori (Aloo ki poori),4
+User_23,Fruit Ice cream (Phalon ka Ice cream),1
+User_23,Stuffed bottle gourd (Stuffed ghiya/lauki),3
+User_24,Orange cream flan,5
+User_24,Gujarati handvo ,4
+User_24,Apple oats chia seed smoothie,1
+User_24,Bathua raita,5
+User_24,Baked potato soup,5
+User_24,Soyabean muthias,3
+User_24,Rice moong dal cheela (Chawal aur moong dal ka cheela),4
+User_25,Grape and orange whip,1
+User_25,Chocolate chip cookies,1
+User_25,Peanut biscuit,3
+User_25,Tutti frutti cake,2
+User_25,Washed moong dal (Dhuli moong ki dal),5
+User_25,Cream puffs,1
+User_25,Spinach mushroom (Palak mushroom),1
+User_25,Poached egg,2
+User_25,Milk cake,3
+User_25,Chocolate eggless cake,4
+User_25,Gram flour and semolina dhokla (Besan suji dhokla),3
+User_25,Christmas bell biscuit,1
+User_26,Soya chunks sweet and sour (Nutrinugget sweet and sour),3
+User_26,Assorted pastry,2
+User_26,Kiwi granola pudding,5
+User_26,Lem-o-gin,3
+User_26,Sweetened yogurt (Shrikhand),5
+User_26,Spinach pakora/pakoda (Palak pakoda),3
+User_26,Carrot apple sandwich (Gajar aur seb ka sandwich),1
+User_26,Besan gatte curry,1
+User_26,Pavlova,3
+User_26,Potato stuffed poori (Aloo ki poori),3
+User_26,Cauliflower with coconut (Nariyal ke saath phoolgobhi),5
+User_27,Deviled egg,4
+User_27,Strawberry ice cream,3
+User_27,Mixed vegetable pakora/pakoda,2
+User_27,Cabbage manchurian (Pattagobhi manchurian),1
+User_27,Sweet Lassi (Meethi lassi),4
+User_27,Chocolate burfi,3
+User_27,Peas pulao (Matar pulao),4
+User_27,Minced meat cutlet,2
+User_27,Pea potato curry (Aloo matar),1
+User_27,Jam and fruit pancake,2
+User_27,Coriander chutney (Hare dhaniye ki chutney),5
+User_28,Masala dosa paneer fillings,5
+User_28,Sunflower cookies,2
+User_28,Consomme au julienne,3
+User_28,Gujarati handvo ,1
+User_28,Tomato fish,2
+User_28,Cauliflower basket,3
+User_29,Tossed green salad,4
+User_29,Soya chunks korma (Nutrinugget korma),3
+User_29,Queen of pudding,4
+User_29,Indian lamb and egg curry (Nargisi kofta),5
+User_29,Carrot and spinach raita (Gajar aur palak ka raita),4
+User_29,Chicken and tomato towers,4
+User_29,Methi parantha/paratha,3
+User_29,Fruit Ice cream (Phalon ka Ice cream),5
+User_29,Sweet split chickpea roti (Sweet channa dal roti/Puranpoli),4
+User_29,Prawn curry (with coconut) (Jhinga curry),3
+User_30,Chocolate cream shells,3
+User_30,Green pea soup (Matar ka soup),1
+User_30,Plain pulao,4
+User_30,Orange cake,3
+User_30,Carrot halwa (Gajar ka halwa),5
+User_30,Milk cookies,3
+User_30,Gram flour and semolina chilla/cheela/savory pancake (Besan suji chilla/cheela),3
+User_30,Garlic chickpea soup (Lahasun aur chane ka shoraba),3
+User_30,Sago cutlet/vadas (Sabudana cutlet/vadas),3
+User_30,Green chilli raita (Hari mirch ka raita),3
+User_30,Poha,3
+User_31,Grape and orange whip,3
+User_31,Bhel puri ,1
+User_31,Cold vanilla souffle,5
+User_31,Jelly biscuit,4
+User_31,Oatmeal Porridge,5
+User_31,Cream of mushroom soup,1
+User_32,Pineapple souffle ,4
+User_32,Lemon meringue pie,3
+User_32,Pear chocholate sunday,2
+User_32,Coconut kheer (Nariyal ki kheer),2
+User_32,Bread pakora/pakoda,1
+User_32,Peas pulao (Matar pulao),1
+User_32,Gram flour halwa (Besan halwa),1
+User_32,Sweet corn soup,2
+User_32,Chocolate burfi,4
+User_32,Shahi paneer,5
+User_32,Carrot cake (Gajar ka cake),1
+User_32,Caramel ice cream,5
+User_32,Chenna murki,5
+User_33,Marble cake,1
+User_33,Chicken walnut sandwich (Chicken aur akhrot ke sandwich),3
+User_33,Choconut ice cream,4
+User_33,Gram flour and semolina chilla/cheela/savory pancake (Besan suji chilla/cheela),5
+User_33,Pineapple souffle ,2
+User_33,Broccoli chicken ala king,2
+User_34,Pea potato sandwich (toasted) (Matar aloo ka sandwich),4
+User_34,Stuffed egg omelette/omlet,2
+User_34,Chicken chowmein,3
+User_34,Lemon meringue pie,4
+User_34,Shahi chicken masala,2
+User_34,Bathua raita,3
+User_34,Instant coffee,3
+User_34,Cardamom cookies (Elaichi cookies),1
+User_34,Vegetable patties ,4
+User_34,Gobi 65,1
+User_35,Tandoori fish,3
+User_35,Fried Egg ,4
+User_35,Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji),4
+User_35,Orange gateau,4
+User_35,Chapati/Roti,5
+User_35,Garlic chickpea soup (Lahasun aur chane ka shoraba),4
+User_35,Vegetable stock,4
+User_35,Checker board sandwich,3
+User_35,Rice flakes (Chiwda/Aval),1
+User_35,Sattu drink,5
+User_35,Poshtik khichdi/khichri,5
+User_36,Mushroom matar,3
+User_36,Semolina cake (Suji/Rava cake),3
+User_36,Semolina halwa (Suji ka halwa),2
+User_36,Soyabean tikki,5
+User_36,Kidney bean sandwich with cottage cheese,5
+User_36,Mintade,5
+User_36,Peanut brittle (Moongfali ki chikki),3
+User_37,Vegetarian egg kofta curry,1
+User_37,Gingerman biscuit,4
+User_37,Classic seasoned black beans,1
+User_37,Stuffed tomatoes (Bharwa tamatar),2
+User_37,Ginger biscuit (Adarak ke biscuit),3
+User_37,Baked brinjal in tomato sauce,1
+User_37,Carrot and cabbage with coconut (Nariyal ke saath pattagobhi aur gajar),1
+User_37,Baked custard,3
+User_37,Small onion pickle ,4
+User_37,Vegetable poha,4
+User_37,Wheat and gram flour ladoo (Atta besan ladoo),1
+User_37,Sweet split chickpea roti (Sweet channa dal roti/Puranpoli),3
+User_37,Thandai,1
+User_37,Pumpkin halwa (Kaddu ka halwa),3
+User_38,Charlotte rousse,5
+User_38,Dal dhokli,1
+User_38,Coleslaw,2
+User_38,Cajun chicken,1
+User_38,Pumpkin halwa (Kaddu ka halwa),3
+User_38,Pearl millet ladoo (Bajra ladoo),3
+User_39,Dalma,5
+User_39,Coconut kheer (Nariyal ki kheer),3
+User_39,Gram flour poori (Besan poori),4
+User_39,Soyabean namak paras,3
+User_39,Cream of tomato soup,4
+User_39,Khatta channa,3
+User_39,Gujarati handvo ,2
+User_39,Fish sandwich ,3
+User_39,Lotus stem curry (Kamal kakdi curry),2
+User_40,Mixed vegetable soup,3
+User_40,French sandwich (toasted),3
+User_40,Dal stuffed poori,5
+User_40,Mango murabba candy,2
+User_40,Potato raita (Aloo ka raita),3
+User_40,Cheese and chilli sandwich ,1
+User_40,Baked potato soup,5
+User_40,Stuffed bittergourd (wet) (Bharwa karele),3
+User_40,Crispy okra/Crispy lady's fingers (Karare bhindi),5
+User_41,Horsegram dal (Kulthi dal) ,5
+User_41,Mint and peanut sandwich,5
+User_41,Hot vanilla souffle,5
+User_41,Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru),3
+User_41,Pearl millet mathri (Bajra mathri),5
+User_41,Besan gatte curry,1
+User_41,Mutton pulao,1
+User_41,Sprouted moong poha ,4
+User_41,Banana milkshake (Kele milkshake),5
+User_41,Mixed vegetable soup,3
+User_41,Cheese and tomato sandwich (Cheese aur tamatar ke sandwich),2
+User_41,Cabbage manchurian (Pattagobhi manchurian),4
+User_41,Masala green chilli pakora/pakoda (Hari mirch kay pakode),3
+User_41,Saunth/Sonth chutney with tamarind/imli,5
+User_42,Methi malai paneer,2
+User_42,Eggless cake,3
+User_42,Tomato onion raita (Tamatar aur pyaaz ka raita),4
+User_42,Curried Cauliflower soup,5
+User_42,Peas kachori (Matar kachori),2
+User_42,Jam tart,2
+User_42,Sago khitchdi/khichri (Sabudana khitchdi/khichri),1
+User_42,Onion raita (Pyaaz ka raita),5
+User_42,Hot potato souffle,2
+User_42,Egg halwa (Ande ka halwa),3
+User_42,Raw papaya with coconut (Papaya thoran),3
+User_42,Consomme au vermicelli,3
+User_42,French dressing,3
+User_42,Cashewnut burfi (Kaju burfi/Kaju katli),2
+User_43,Poshtik chilla/cheela,4
+User_43,Strawberry and vanilla cake with butter icing,3
+User_43,Hot spinach souffle,5
+User_43,Cream puffs,4
+User_43,Spinach chickpeas cutlet (Palak channa dal cutlet),2
+User_43,Banana appam,5
+User_43,Carrot and spinach raita (Gajar aur palak ka raita),5
+User_44,Meringue and rice pudding,5
+User_44,Masala green chilli pakora/pakoda (Hari mirch kay pakode),2
+User_44,"Cauliflower, pea and potato bhujia (Phoolgobhi, matar aur aloo bhujia)",4
+User_44,Bottle gourd burfi (Ghiya/Lauki burfi),3
+User_44,"Lemon rice (Pulihora, Elumichai sadam, Chitranna)",5
+User_44,Shepherd's pie (vegetarian),1
+User_45,Avial,4
+User_45,Cream of broccoli soup,1
+User_45,Apple cake (Seb ka cake),1
+User_45,Mango vanilla custard,1
+User_45,Christmas star biscuit,1
+User_45,Uttapam,5
+User_45,Bathua bhujia,5
+User_45,Beans foogath,5
+User_45,Curried Cauliflower soup,4
+User_45,Tamarind chutney (Chintapandu pachadi/Puli chutney),4
+User_45,Poshtik khichdi/khichri,1
+User_45,Split bengal gram dal (Channa dal),5
+User_45,Carrot apple sandwich (Gajar aur seb ka sandwich),4
+User_45,Mango raita (Aam ka raita),3
+User_46,Pancake,4
+User_46,Espreso coffee,5
+User_46,Cheese toast,4
+User_46,Poshtik namak paras,5
+User_46,Mushroom matar,2
+User_46,Vegetable upma,5
+User_46,Lotus seed halwa (Kamal gattay ka halwa),3
+User_46,Christmas wreath biscuit,1
+User_46,Fried Egg ,2
+User_46,Clear tomato soup (Tamatar ka soup),1
+User_46,Wheat flour and moong dal burfi (Atta aur moong dal ki burfi),2
+User_46,Washed moong dal (Dhuli moong ki dal),4
+User_46,Tutti frutti cake,5
+User_47,Coffee ice cream,4
+User_47,Chocolate ice cream,2
+User_47,Green chutney,2
+User_47,Buttermilk biscuit,3
+User_47,Sprouts upma ,1
+User_47,Phirni,3
+User_47,Cauliflower kofta curry (Phoolgobhi kofta curry),2
+User_47,Ice box cookies,1
+User_48,Paneer pulao,4
+User_48,Bottle gourd burfi (Ghiya/Lauki burfi),1
+User_48,Vegetable poha,3
+User_48,Apple mousse,4
+User_48,Coffee ice cream,4
+User_48,Watercress sandwich,5
+User_48,Mixed vegetable soup,5
+User_48,Boondi raita,3
+User_48,Apple sago payasam (Seb aur sabudana ki kheer),5
+User_49,Hawain salad,4
+User_49,Paneer pakora/pakoda,1
+User_49,Methi parantha/paratha,4
+User_49,Sattu drink,2
+User_49,Honey cake,3
+User_49,Spinach mutton (Palak mutton),5
+User_49,Jam filling,4
+User_49,Paaner do pyaza,4
+User_50,Christmas tree biscuit,3
+User_50,Pavlova,3
+User_50,Plain burfi (Burfi),4
+User_50,Gram flour and semolina chilla/cheela/savory pancake (Besan suji chilla/cheela),3
+User_50,Vegetables stir fry ,5
+User_51,Cheese open sandwich,4
+User_51,Dahi vadas/Dahi bhalla,5
+User_51,Fermented bamboo shoot pickle (Mesu pickle),5
+User_51,Pineapple souffle ,3
+User_51,Chocolate eclairs,3
+User_52,Sprouts upma ,4
+User_52,Split bengal gram with bottle gourd (Channa dal with ghiya/lauki),5
+User_52,Classic seasoned black beans,2
+User_52,Tossed green salad,5
+User_52,Uttapam,3
+User_52,Vegetable poha,4
+User_52,Masala arbi,1
+User_53,Tandoori parantha/paratha,5
+User_53,Beans foogath,1
+User_53,Pea potato curry (Aloo matar),2
+User_53,Fried fish (Indian style) (Tali hui machli),4
+User_53,Shahi tukre,4
+User_53,Potato parantha/paratha (Aloo ka parantha/paratha),5
+User_53,Pea curry (Matar ki sabzi),3
+User_53,Charlotte rousse,5
+User_53,Custard tart,3
+User_53,Stuffed bittergourd (wet) (Bharwa karele),5
+User_54,Chicken and cheese souffle,2
+User_54,Caramel ice cream,2
+User_54,Gulab jamun with milk powder,3
+User_54,Butter chicken,2
+User_54,Peanut cutlet (Mungfali ke cutlet),5
+User_54,Beans and macaroni,2
+User_54,Sarson ka saag,2
+User_54,"Cauliflower, pea and potato bhujia (Phoolgobhi, matar aur aloo bhujia)",5
+User_54,Soya seekh kebab,5
+User_54,Rice kheer (Chawal ki kheer),5
+User_54,Plain parantha/paratha,3
+User_55,Olive biscuit,4
+User_55,Puffy omelette/omlet,5
+User_55,Checker board sandwich,2
+User_55,Mal pua,5
+User_55,Veg manchurian,3
+User_55,Vegetable seekh kebab,5
+User_55,Cheese soup,1
+User_55,Semolina upma (Suji/Rava upma),4
+User_55,Vermicelli kheer (Semiya/Seviyan ki kheer),3
+User_55,Chicken stew,2
+User_55,Plain omelette/omlet,5
+User_55,Cheese and mushroom tart,5
+User_55,Cold chocolate souffle,2
+User_55,Baked potato soup,5
+User_56,Masala biscuit,1
+User_56,Minced meat pancake (with chicken),4
+User_56,Vegetarian club sandwich,1
+User_56,Orange omelette/omlet,3
+User_56,Lasagne with meat sauce,5
+User_57,Tomato aspic,3
+User_57,Fruit Ice cream (Phalon ka Ice cream),3
+User_57,Orange milkshake (Narangi milkshake),1
+User_57,Baked stuffed fish,1
+User_57,Murmura chikki,5
+User_57,Spaghetti bolognese,1
+User_57,Strawberry and vanilla cake with butter icing,1
+User_57,Chicken sweet corn soup,1
+User_57,Al yakhani,1
+User_58,Onion raita (Pyaaz ka raita),5
+User_58,Fruit Ice cream (Phalon ka Ice cream),3
+User_58,Orange souffle,5
+User_58,Shepherd's pie (vegetarian),3
+User_58,Sprouted moong dal chat,1
+User_58,Baked potato soup,2
+User_58,Vegetable patties ,2
+User_58,Carrot cake (Gajar ka cake),3
+User_58,Vermicelli kheer (Semiya/Seviyan ki kheer),2
+User_58,Dhansak (vegetarian),5
+User_58,Tandoori fish,2
+User_58,Kesari bath,2
+User_58,White stock,2
+User_59,Potato pakora/pakoda (Aloo pakoda),2
+User_59,Chocolate sauce,5
+User_59,Spinach burfi (Palak burfi),2
+User_59,Beetroot and egg salad (Chukandar aur ande ka salad),3
+User_59,Creamy chicken,1
+User_59,Fried fish and Chips (English Style) (Tali hui machli aur chips),4
+User_59,Vegetable and cheese pie,5
+User_59,Saunth/Sonth chutney with tamarind/imli,3
+User_60,Peas pulao (Matar pulao),5
+User_60,Pomegranate raita (Anaar ka raita),1
+User_60,Mango mousse,3
+User_60,Mayonnaise vegetable dip,3
+User_60,Salami sandwich,2
+User_60,Mulligatawny soup,2
+User_60,Beans with coconut (Nariyal aur sem/phali; Beans thoran),3
+User_60,Garlic chutney/Poondu chutney (Lahasun ki chutney),1
+User_60,Chilli paneer,5
+User_60,Mango milkshake (Aam milkshake),4
+User_60,Peas poori (Matar ki poori),5
+User_60,Bread upma,4
+User_60,Mutton biryani/biriyani,1
+User_61,Peanut butter cucumber sandwich,3
+User_61,Cauliflower parantha/paratha (Phoolgobhi ka parantha/paratha),4
+User_61,Cracked wheat porridge (Meetha daliya),5
+User_61,Dry arbi (Sookhi arbi),4
+User_61,Egg in a pepper,2
+User_61,Mango vanilla custard,4
+User_62,Chocolate chip cookies,4
+User_62,Saunth/Sonth chutney with tamarind/imli,5
+User_62,Cauliflower potato canjee,2
+User_62,Mutton korma,1
+User_62,Penne platter,2
+User_62,Scotch egg,3
+User_62,Whole urad (Urad ki dal),4
+User_62,Garlic soup,5
+User_62,French omelette/omlet,2
+User_62,Home made egg noodles,2
+User_63,Thickened sweetened milk (Rabri),2
+User_63,Mushroom pulao,2
+User_63,Beetroot poori (Chukandar ki poori),5
+User_63,Orange chiffon pie,2
+User_63,Swiss roll,4
+User_63,Chicken lasagne,3
+User_63,Instant idli (with semolina),2
+User_63,Spinach pakora/pakoda (Palak pakoda),5
+User_63,Coconut chutney (Nariyal ki chutney),5
+User_64,Orange milkshake (Narangi milkshake),3
+User_64,Gingerman biscuit,5
+User_64,Cold pineapple souffle,2
+User_64,Cheese and tomato sandwich (Cheese aur tamatar ke sandwich),1
+User_64,Vanilla ice cream without egg,2
+User_64,Fish cutlet (Machli ka cutlet),4
+User_64,Rasbhari,2
+User_64,Salami sandwich,2
+User_64,Methi pakora/pakoda (Methi ke pakode),4
+User_64,Small onion pickle ,2
+User_64,Lemon chiffon pie,1
+User_64,Chocolate chiffon cake,5
+User_64,Pear chocholate sunday,4
+User_65,Stewed apple with custard,1
+User_65,Marble cake,1
+User_65,Jal jeera,3
+User_65,Cabbage kofta curry (Pattagobhi kofta curry),1
+User_65,Choux swans,2
+User_65,Rasmalai,1
+User_65,Sweet raita (Meetha raita),3
+User_65,Spinach paneer (Palak paneer),4
+User_65,Paneer pea sandwich (toasted) (Paneer matar ka sandwich),1
+User_65,Dhokla,5
+User_65,Cheese and mushroom omelette/omlet,2
+User_65,Potato pakora/pakoda (Aloo pakoda),2
+User_65,Mushroom matar,2
+User_65,Pineapple pastry ,5
+User_66,Mint and peanut sandwich,5
+User_66,Saunth/Sonth chutney with tamarind/imli,5
+User_66,Coffee pear alaska,4
+User_66,Fish cutlet (Machli ka cutlet),3
+User_66,Cream horns,2
+User_66,Consomme au vermicelli,1
+User_67,Mintade,4
+User_67,Cumin infused water (Jeere/Zeere ka pani),3
+User_67,Gram flour ladoo (Besan ladoo),2
+User_67,Milk cookies,5
+User_67,Pumpkin soup,5
+User_67,Sprouted moong raita ,2
+User_67,Whole moong (Moong ki dal),2
+User_67,Vegetable namkeen jave,5
+User_67,Boondi raita,2
+User_67,Strawberry and vanilla cake with butter icing,4
+User_67,Fish pakora/pakoda,4
+User_68,Dry mango chutney (Sookhe aam ki chutney),4
+User_68,Ducheese potato,3
+User_68,Poshtik cutlet,2
+User_68,Paneer makhana korma,3
+User_68,Peanut raita (Mungfali ka raita),3
+User_68,Mango cheesecake,4
+User_68,Spaghetti with paneer balls and tomato sauce,5
+User_68,Pav bhaji masala,4
+User_68,Vanilla ice cream without egg,2
+User_68,Egg cutlet (Anda cutlet),1
+User_68,Roasted cauliflower steak,1
+User_68,Pea keema sandwich (toasted) (Matar aur keema ka sandwich),3
+User_69,Rich chocolate mousse,3
+User_69,Pea paneer curry (Matar paneer),1
+User_69,Strawberry ice cream,4
+User_69,Cheese straws,5
+User_69,Frozen frosty fruit salad (Phalon ka salaad),4
+User_69,Plain urad dal vada (Uzunne vada/Minapa garelu/Ulundu vadai/Medu vada),1
+User_69,Cold vanilla souffle,4
+User_69,Hot cheese souffle,5
+User_69,Masala dosa,2
+User_69,Consomme au julienne,5
+User_69,Masala vada,1
+User_69,Cabbage and peas (Pattagobhi aur matar),5
+User_69,Potato aigrettes,3
+User_70,Vermicelli porridge (Semiya/Seviyan porridge),3
+User_70,Mutton yakhni,1
+User_70,Khatta channa,3
+User_70,Pea kofta curry (Matar kofta curry),2
+User_70,Rice upma,5
+User_70,Semolina porridge (Suji/Rava daliya),5
+User_70,Washed urad dal (Dhuli urad ki dal),1
+User_70,Plain pulao,5
+User_70,Bottle gourd kheer (Ghiya/Lauki kheer),4
+User_70,Chenna murki,2
+User_70,Sunset and sunrise open sandwich,5
+User_70,Soya chikki,2
+User_71,Masala urad dal vada,2
+User_71,Fruit Ice cream (Phalon ka Ice cream),3
+User_71,Milk cake,3
+User_71,Vegetable burger,4
+User_71,Hot vanilla souffle,3
+User_71,Chocolate pudding,1
+User_71,Paneer soup,5
+User_71,Kiwi granola pudding,1
+User_71,Submarine sandwich,4
+User_71,Orange omelette/omlet,1
+User_71,Soyabean muthias,2
+User_71,Fruit flan,5
+User_71,Peanut butter cucumber sandwich,5
+User_71,Cabbage and peas (Pattagobhi aur matar),4
+User_72,Chhena poda,3
+User_72,Mint tomato chutney (Pudinay aur tamatar ki chutney),3
+User_72,Lotus stem kofta curry (Kamal kakdi kofta curry),5
+User_72,Sesame biscuit (Til ke biscuit),3
+User_72,Rice moong dal cheela (Chawal aur moong dal ka cheela),3
+User_72,Potato nests,4
+User_72,Soyabean muthias,2
+User_72,Roast chicken,3
+User_72,Semolina kheer (Suji/Rava kheer),5
+User_72,Pumpkin raita (Kaddu ka raita),4
+User_73,Spinach souffle ,3
+User_73,Dundee cake,3
+User_73,Mint and peanut raita (Pudinay aur moongfali ka raita),3
+User_73,Indian lamb and egg curry (Nargisi kofta),4
+User_73,Cherry and walnut cookies,1
+User_73,Cheese pudding,4
+User_73,Mixed vegetable soup,4
+User_73,Orange cream tart,5
+User_73,Chocolate eclairs,5
+User_73,Ginger bread man,4
+User_73,Gram flour burfi (Besan burfi),2
+User_73,Masala dosa mixed vegetable fillings,2
+User_73,Apple cake (Seb ka cake),2
+User_74,Vegetable pancake,3
+User_74,Fruit salad (Phalon ka salaad),4
+User_74,Cabbage kofta curry (Pattagobhi kofta curry),5
+User_74,Raw turnip with coconut ,3
+User_74,Kale salad,1
+User_74,Spaghetti bolognese,4
+User_74,Tomato chicken,3
+User_74,Tandoori parantha/paratha,2
+User_74,Cold tomato soup,3
+User_74,Potato parantha/paratha (Aloo ka parantha/paratha),4
+User_75,Yam kofta curry (Zimikand/Suran kofta curry),5
+User_75,Cheese pudding,5
+User_75,Tandoori chicken,2
+User_75,Fermented bamboo shoot pickle (Mesu pickle),1
+User_75,Meat consomme (with mutton),3
+User_75,French dressing,2
+User_75,Cauliflower basket,4
+User_75,Cheese balls,3
+User_75,Raw banana kofta curry (Kela kofta curry),2
+User_75,Methi thepla,4
+User_75,Meringue and rice pudding,3
+User_75,Mooli bhujia,2
+User_75,Sesame chickpeas brittle (Til aur channe ki chikki),3
+User_76,Mixed vegetable pulao,3
+User_76,Mango vanilla custard,3
+User_76,Stuffed round gourd (Bharwa tinde),2
+User_76,Mutton do piaza,3
+User_76,Dry potato (Sookhe aloo),4
+User_76,Brinjal bhartha (Baingan ka bhartha),3
+User_76,Baked potato with skin ,1
+User_76,Vegetable burger,4
+User_76,Handi chicken,5
+User_77,Panchmel dal,1
+User_77,Bottle gourd soup (Ghiya/Lauki soup),3
+User_77,Banana cake (Kele ka cake),2
+User_77,Chicken sweet and sour,3
+User_77,Spaghetti and cheese balls in tomato sauce,1
+User_77,Jackfruit/Kathal (dry),5
+User_77,Creamy chicken,3
+User_77,Dal makhani,4
+User_77,Apple crumb pudding,5
+User_77,Roast chicken,4
+User_77,Summer cooler,4
+User_77,Crunchy butterscotch,3
+User_77,Fruit salad (Phalon ka salaad),4
+User_77,Sesame chickpeas brittle (Til aur channe ki chikki),2
+User_78,Chum chum,2
+User_78,Victorian sandwich cake,2
+User_78,Carrot kheer (Gajar ki kheer),5
+User_78,Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji),2
+User_78,Chocochip ice cream,4
+User_78,Masala green chilli pakora/pakoda (Hari mirch kay pakode),1
+User_78,Sambar,2
+User_78,Pumpkin cookies ,1
+User_78,Cabbage kheer (Pattagobhi ki kheer),4
+User_78,Shahi tukre,4
+User_78,Beetroot and egg salad (Chukandar aur ande ka salad),2
+User_78,Kidney bean sandwich with cottage cheese,3
+User_78,Bread and butter pudding ,2
+User_79,Makki ki roti,1
+User_79,Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru),4
+User_79,Moong dal kheer,5
+User_79,Plain pulao,4
+User_79,Tomato onion raita (Tamatar aur pyaaz ka raita),1
+User_79,Pineapple milkshake with ice cream (Ananas milkshake ice cream ke saath),3
+User_79,Chicken sandwich (toasted),3
+User_79,Flan pastry,2
+User_79,Soya chunks korma (Nutrinugget korma),5
+User_79,Black channa pulao/ Bengal gram pulao (Kale chane ka pulao),2
+User_79,Pumpkin coconut burfi (Kaddu aur nariyal ki burfi),5
+User_79,Paneer makhana korma,5
+User_79,Potato stuffed poori (Aloo ki poori),3
+User_80,Urad sabut special,2
+User_80,Roast potatoes ,5
+User_80,Pumpkin raita (Kaddu ka raita),3
+User_80,Makhana kheer,2
+User_80,Cheese and tomato sandwich (Cheese aur tamatar ke sandwich),1
+User_80,Cauliflower au gratin,5
+User_80,Chocolate sponge cake,3
+User_80,Cream of broccoli soup,5
+User_81,Plain khitchdi (Plain khichri/khichdi),2
+User_81,Rasam with lemon (Nimmakaya rasam/Nimmakaya charu/Elumichai rasam/Nimbe hannina saaru),1
+User_81,Coffee biscuit,3
+User_81,Banana cake (Kele ka cake),5
+User_81,Chickpea flour cookies (Sweet besan rounds/cookies),5
+User_82,Black channa curry/Bengal gram curry (Kale chane ki curry),5
+User_82,Victorian sandwich cake,5
+User_82,Spicy chutney sandwich,2
+User_82,Olive biscuit,5
+User_82,Sprouted moong parantha/paratha,4
+User_82,Vegetable pancake,4
+User_82,Coconut biscuit (Nariyal ke biscuit),3
+User_82,Lassi (salted),2
+User_82,Pomegranate raita (Anaar ka raita),4
+User_82,Finger millet cake (Ragi cake),5
+User_83,Sev (Omapodi/Karapusa),5
+User_83,Cream of spinach soup,5
+User_83,Fermented bengal gram vada (Khameerikrit/Ufna hua channa dal ka vada),2
+User_83,Gunjia,1
+User_83,Coffee pear alaska,1
+User_83,Poshtik chilla/cheela,2
+User_83,Minced meat samosa (Keema ka samosa),4
+User_83,Oats burfi,1
+User_84,Bathua poori,4
+User_84,Chocolate pastry,5
+User_84,Methi poori,5
+User_84,Pineapple milkshake (Ananas milkshake),1
+User_84,Potato parantha/paratha (Aloo ka parantha/paratha),2
+User_84,Dum aloo,3
+User_85,Jellied sunshine fruit salad,3
+User_85,Almond biscuit (Badam ke biscuit),3
+User_85,Sattu drink,3
+User_85,Garlic chickpea soup (Lahasun aur chane ka shoraba),3
+User_85,Hot fish souffle,5
+User_85,Shepherd's pie (vegetarian),4
+User_85,Raw turnip with coconut ,5
+User_86,Orange cream tart,1
+User_86,Sweet plain biscuit,3
+User_86,Shepherd's pie (with minced meat),2
+User_86,Vegetarian egg kofta curry,4
+User_86,Vanilla ice cream with apples in hot cherry sauce,1
+User_86,Shahi suji halwa,2
+User_86,Peas poori (Matar ki poori),2
+User_86,Banana cake (Kele ka cake),1
+User_86,Spinach mushroom (Palak mushroom),4
+User_86,Stuffed bittergourd (dry) (Bharwa karela),3
+User_86,Spaghetti with paneer balls and tomato sauce,1
+User_86,Paneer shaslik/tikka,5
+User_86,Cheese and chilli sandwich ,2
+User_86,Jackfruit/Kathal (dry),5
+User_87,Pea potato curry (Aloo matar),1
+User_87,Egg cutlet (Anda cutlet),5
+User_87,Mutton chops,3
+User_87,Stuffed capsicum (Bharwa shimla mirch),1
+User_87,Rice kheer (Chawal ki kheer),5
+User_87,Clear tomato soup (Tamatar ka soup),4
+User_87,Soya chunks korma (Nutrinugget korma),3
+User_87,Hot lemon souffle,5
+User_87,Methi chaman,4
+User_87,Vegetable stock,3
+User_88,Sattu drink,5
+User_88,Chicken and corn open sandwich,2
+User_88,Masala souffle ,4
+User_88,Fish pie,4
+User_88,Fish sandwich ,5
+User_88,Kashmiri mutton koftas (Gushtaba),2
+User_88,Chicken sweet corn soup,3
+User_88,Roast chicken,5
+User_88,Orange omelette/omlet,5
+User_88,Hot vanilla souffle,1
+User_88,Banana cake (Kele ka cake),3
+User_88,Vegetable and mayonnaise sandwich,3
+User_88,Rasbhari,4
+User_88,Buttermilk biscuit,1
+User_89,Lemon cake,2
+User_89,Peanut raita (Mungfali ka raita),4
+User_89,Paushtik roti,2
+User_89,Semolina ladoo with nuts (Suji/Rava ladoo with nuts),5
+User_89,Danish cookies,1
+User_89,Lotus seed halwa (Kamal gattay ka halwa),1
+User_89,Semolina upma (Suji/Rava upma),1
+User_89,Frozen frosty fruit salad (Phalon ka salaad),3
+User_89,Green gram whole with baghar (Sabut moong dal with tadka),2
+User_89,Chilli paneer,2
+User_90,Grape and orange whip,4
+User_90,Bottle gourd burfi (Ghiya/Lauki burfi),1
+User_90,Jackfruit kofta curry (Kathal ka kofta curry),5
+User_90,Mango murabba candy,4
+User_90,Lemonade,5
+User_90,Hot vanilla souffle,2
+User_90,Woodapple juice (Bel ka sharbat),4
+User_91,Spaghetti with paneer balls and tomato sauce,3
+User_91,Sweet couscous dessert,4
+User_91,Washed urad dal (Dhuli urad ki dal),1
+User_91,Beans and macaroni,3
+User_91,Coffee ice cream,5
+User_91,Khatta channa,4
+User_91,Gobi 65,2
+User_91,Mixed vegetable pakora/pakoda,5
+User_91,Navratan pulao,5
+User_92,Pineapple milkshake (Ananas milkshake),2
+User_92,Tomato ginger chutney (Tamatar adarak ki chutney),2
+User_92,Pin wheel biscuit,3
+User_92,Chicken walnut sandwich (Chicken aur akhrot ke sandwich),2
+User_92,Soft Custard (stirred),4
+User_92,Masala onion pakora/pakoda (Pyaaz ke pakode),4
+User_92,Macroni cheese pie,1
+User_92,Pineapple raita (Ananas ka raita),4
+User_92,Ribbon sandwich,4
+User_92,Gingerman biscuit,5
+User_93,Spinach kofta curry (Palak kofta curry),4
+User_93,Roghan josh,5
+User_93,Baked fish with cheese sauce,5
+User_93,Orange omelette/omlet,5
+User_93,Rich chocolate mousse,3
+User_93,Potato cauliflower (Aloo gobhi),4
+User_93,Green pea soup (Matar ka soup),3
+User_93,Mango raita (Aam ka raita),4
+User_94,Chilli paneer,1
+User_94,Gingerman biscuit,5
+User_94,Pineapple pastry ,5
+User_94,Orange biscuit,2
+User_94,Deviled egg,5
+User_94,Cream puffs,4
+User_94,Chilli chicken,1
+User_95,Masala arbi,2
+User_95,Semolina burfi (Suji/Rava burfi),5
+User_95,Cabbage rolls (curry) ((Pattagobhi rolls)(curry)),3
+User_95,Chickpeas curry (Safed channa curry),1
+User_95,Whole moth (Moth ki dal),1
+User_95,Plain burfi (Burfi),4
+User_96,Horsegram dal (Kulthi dal) ,3
+User_96,Pin wheel biscuit,3
+User_96,Sauteed radishes with green beans,3
+User_96,Khatta channa,1
+User_96,Tamarind chutney (Chintapandu pachadi/Puli chutney),5
+User_96,Mango cheesecake,1
+User_96,Cheese and chilli sandwich ,2
+User_97,Gram flour halwa (Besan halwa),2
+User_97,Plain parantha/paratha,4
+User_97,Wheat and gram flour ladoo (Atta besan ladoo),4
+User_97,Pea potato curry (Aloo matar),1
+User_97,Apple mousse,5
+User_97,Pav bhaji masala,3
+User_98,Prawn curry (with coconut) (Jhinga curry),1
+User_98,Idli,2
+User_98,Cucumber and yogurt salad (Kheere aur dahi ka salad),2
+User_98,Spinach chickpeas cutlet (Palak channa dal cutlet),4
+User_98,Spring basket salad,5
+User_98,Fruit Ice cream (Phalon ka Ice cream),2
+User_98,Peas kachori (Matar kachori),3
+User_99,Fish pakora/pakoda,3
+User_99,Corn omelette/omlet,4
+User_99,Sunflower cookies,3
+User_99,Kashmiri mutton koftas (Gushtaba),2
+User_99,Boondi raita,1
+User_99,Honey cake,2
+User_99,Lentil soup,3
+User_99,Methi poori,3
+User_99,Potato samosa (Aloo ka samosa),3
+User_100,Moong bean dosa (Pesarattu),5
+User_100,Ice box cookies,3
+User_100,Cold summer garden soup,3
+User_100,Baked eggs in tomato sauce,5
+User_100,Paneer shaslik/tikka,3
+User_100,Coconut finger,4
+User_100,Soya chunks sweet and sour (Nutrinugget sweet and sour),1

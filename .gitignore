@@ -1,0 +1,72 @@
+# ==============================
+# 🌐 GLOBAL IGNORE (COMMON)
+# ==============================
+__pycache__/
+*.py[cod]
+*.log
+*.env
+*.sqlite3
+*.db
+*.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+*.bak
+*.tmp
+*.cache/
+.env
+.env.*
+
+# ==============================
+# 🐍 PYTHON / FASTAPI BACKEND
+# ==============================
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+Scripts/
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# Pydantic and FastAPI generated
+*.json
+*.yaml
+
+# ==============================
+# 🐦 FLUTTER FRONTEND
+# ==============================
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub-cache/
+build/
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+pubspec.lock
+
+# ==============================
+# ⚙️ SYSTEM FILES
+# ==============================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.iml
+
+# ==============================
+# 🧪 TESTING FILES
+# ==============================
+.coverage
+.tox/
+.pytest_cache/
+coverage.xml
+test-reports/
